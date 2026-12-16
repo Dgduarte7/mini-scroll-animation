@@ -1,3 +1,8 @@
+/*
+ * Scroll Animation — estilos
+ * Caixas que entram deslizando pelas laterais conforme a página é rolada.
+ */
+
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
 * {
@@ -19,6 +24,7 @@ h1 {
   margin: 10px;
 }
 
+/* Caixa: começa fora da tela, à direita */
 .box {
   background-color: steelblue;
   color: #fff;
@@ -34,10 +40,12 @@ h1 {
   transition: transform 0.4s ease;
 }
 
+/* Caixas pares começam à esquerda */
 .box:nth-of-type(even) {
   transform: translateX(-400%);
 }
 
+/* Visível: volta para o centro */
 .box.show {
   transform: translateX(0);
 }
